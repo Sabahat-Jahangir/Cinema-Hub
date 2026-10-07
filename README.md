@@ -285,8 +285,4 @@ Follow [DEPLOY-NETLIFY.md](DEPLOY-NETLIFY.md) step by step.
 | Add Shows keeps loading | `TMDB_API_KEY` must be the long Read Access Token |
 | Server waits about 30 seconds, then errors | Wrong `MONGODB_URI`, or your IP is not allowed in Atlas Network Access |
 
----
 
-## License and acknowledgement
-
-Released under the MIT License (see `LICENSE`). Based on the open-source QuickShow project by Elysée NIYIBIZI.
