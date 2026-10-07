@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <title>Sehrish Cinema Hub</title>
+  <path d="M5 6H27A3 3 0 0 1 30 9V12.5A3.5 3.5 0 0 0 30 19.5V23A3 3 0 0 1 27 26H5A3 3 0 0 1 2 23V19.5A3.5 3.5 0 0 0 2 12.5V9A3 3 0 0 1 5 6Z" fill="#D9A441"/>
+  <path d="M23 9.5V22.5" stroke="#150D10" stroke-width="1.5" stroke-dasharray="2 2" stroke-linecap="round" opacity="0.55"/>
+  <path d="M10.5 11.5V20.5L18 16Z" fill="#150D10"/>
+</svg>

@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Limelight&family=Manrope:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+/* Sehrish Cinema Hub theme
+   Brass gold accents and velvet maroon glows, inspired by classic
+   Pakistani single-screen cinema halls. */
+@theme {
+  --color-primary: #d9a441; /* brass gold */
+  --color-primary-dull: #c08a2c; /* brass gold, hover */
+  --color-on-primary: #1a0f12; /* text on gold */
+  --color-velvet: #7e1f2e; /* curtain maroon */
+  --color-ink: #150d10; /* page background */
+
+  /* Warm greys that sit well with maroon and gold */
+  --color-gray-50: #faf6f6;
+  --color-gray-100: #f2ebec;
+  --color-gray-200: #e4d9db;
+  --color-gray-300: #d3c7c9;
+  --color-gray-400: #ae9fa2;
+  --color-gray-500: #8a7a7d;
+  --color-gray-600: #655659;
+  --color-gray-700: #463a3d;
+  --color-gray-800: #2e2427;
+  --color-gray-900: #1f171a;
+  --color-gray-950: #120b0d;
+
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Limelight", Georgia, serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #655659 #1f171a;
+}
+
+body {
+  color: white;
+  background-color: var(--color-ink);
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Velvet curtain backdrop for the hero when no show is featured */
+.hero-curtain {
+  background:
+    radial-gradient(ellipse at 75% 30%, rgba(217, 164, 65, 0.22), transparent 55%),
+    repeating-linear-gradient(90deg, #3d0d15 0px, #6b1a28 24px, #3d0d15 48px);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation-duration: 0.01ms !important;
+  }
+}

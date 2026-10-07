@@ -1,0 +1,30 @@
+# Netlify configuration for Sehrish Cinema Hub
+# Website:  client/  -> built with Vite, served from client/dist
+# Backend:  server/  -> Express API running as one Netlify Function
+
+[build]
+  command = "npm ci --prefix server --no-audit --no-fund && npm ci --prefix client --no-audit --no-fund && npm run build --prefix client"
+  publish = "client/dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # These values are public (they end up in the website code), so the
+  # secrets scanner should not treat them as leaked secrets.
+  SECRETS_SCAN_OMIT_KEYS = "VITE_CLERK_PUBLISHABLE_KEY,CLERK_PUBLISHABLE_KEY,VITE_TMDB_IMAGE_BASE_URL"
+
+[functions]
+  directory = "server/functions"
+  node_bundler = "esbuild"
+
+# 1) All API calls go to the backend function
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+  force = true
+
+# 2) Every other page is handled by the React app (so refreshing /movies/123 works)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
